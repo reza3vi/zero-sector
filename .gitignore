@@ -1,0 +1,3 @@
+dist/
+results/
+.playwright-mcp/
